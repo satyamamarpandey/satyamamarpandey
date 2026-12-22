@@ -625,3 +625,5 @@ Explore the products, follow the work, or reach out.
 <img src="https://komarev.com/ghpvc/?username=satyamamarpandey&style=for-the-badge&color=111827&label=THANKS+FOR+VISITING" alt="Profile visits" />
 
 </div>
+
+[Kaggle](https://www.kaggle.com/satyamapandey)
