@@ -627,3 +627,5 @@ Explore the products, follow the work, or reach out.
 </div>
 
 [Kaggle](https://www.kaggle.com/satyamapandey)
+
+Profiles: [Wikidata](https://www.wikidata.org/wiki/Q142170000) | [ORCID](https://orcid.org/0009-0002-9127-6960) | [Google Scholar](https://scholar.google.com/citations?user=ssq1O9QAAAAJ) | [ResearchGate](https://www.researchgate.net/profile/Satyam-Pandey-31) | [Web of Science](https://www.webofscience.com/wos/author/record/RVQ-2461-2026) | [about.me](https://about.me/satyam-pandey) | [SpeakerHub](https://speakerhub.com/speaker/satyam-pandey) | [Product Hunt](https://www.producthunt.com/@pandeysatyam) | [Sessionize](https://sessionize.com/satyampandey/) | [The Org](https://theorg.com/org/brandsap/person/satyam-pandey) | [Dev.to](https://dev.to/pandeysatyam) | [YouTube](https://www.youtube.com/@pandey.satyam) | [Stack Overflow](https://stackoverflow.com/users/33316127) | [Crunchbase](https://www.crunchbase.com/person/satyam-pandey-ffc0) | [Peerlist](https://peerlist.io/pandeysatyam) | [Qwoted](https://app.qwoted.com/sources/satyam-pandey) | [X](https://x.com/7satyampandey)
