@@ -32,6 +32,16 @@
 
 Satyam Pandey is an AI builder, founder of [Brandsap](https://brandsap.com/) and a Senior Quantitative Analyst at Exelon, with an MS in Computer Science from the New Jersey Institute of Technology. His portfolio is at [pandeysatyam.com](https://pandeysatyam.com/), including [About](https://pandeysatyam.com/about.html) and [Projects](https://pandeysatyam.com/projects.html). You can also find him on [LinkedIn](https://www.linkedin.com/in/pandeysatyam/).
 
+## Research and speaking
+
+I publish under **Satyam Adharchandra Pandey**. My independent research focuses on dependable AI systems, data quality and energy demand forecasting.
+
+- [ORCID](https://orcid.org/0009-0002-9127-6960) · [Google Scholar](https://scholar.google.com/citations?user=ssq1O9QAAAAJ) · [OpenAlex](https://openalex.org/A5170229401) · [ResearchGate](https://www.researchgate.net/profile/Satyam-Pandey-31)
+- [Research Square preprint: reliability calibration of operational day-ahead electricity demand forecasts](https://doi.org/10.21203/rs.3.rs-12158831/v1) (2026, not peer reviewed)
+- IEEE BigData 2026 workshop presentations: [LRLS](https://lrls.org/schedule.html) and [TrustAI-BD](https://trustai-bd-2026.github.io/TrustAI-BD/) (December 14, 2026; IEEE Xplore publication not yet verified)
+- [AIChE 2024 co-authored conference presentation](https://proceedings.aiche.org/conferences/aiche-annual-meeting/2024/proceeding/paper/39e-machine-learning-and-deep-learning-models-analysis-and-prediction-pharmaceutical-powder-blend)
+- [BrowserStack and WebdriverIO New York meetup](https://www.ministryoftesting.com/events/new-york-meetup) (October 2024)
+
 <h1 align="center">⚡ FOUNDER SNAPSHOT</h1>
 
 <div align="center">
