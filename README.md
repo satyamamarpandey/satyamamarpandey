@@ -510,12 +510,12 @@ Building products while working professionally in quantitative analytics.
 
 New Jersey Institute of Technology
 
-MS in Computer Science · GPA 3.90 / 4.00 · Academic Scholarship
+MS in Computer Science · GPA 3.90 / 4.00 · Paid research assistant on NSF-funded projects
 
 <br/>
 
 <img src="https://img.shields.io/badge/Great_Employee-ZS_Associates-5B2C83?style=for-the-badge" alt="ZS recognition" />
-<img src="https://img.shields.io/badge/Academic_Scholarship-NJIT-C8102E?style=for-the-badge" alt="NJIT scholarship" />
+<img src="https://img.shields.io/badge/Paid_Research_Assistant-NSF_NJIT-C8102E?style=for-the-badge" alt="Paid research assistant on NSF-funded projects at NJIT" />
 <img src="https://img.shields.io/badge/AWS-Cloud_Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
 <img src="https://img.shields.io/badge/Harvard-Data_Science-A51C30?style=for-the-badge" alt="Harvard Data Science" />
 
